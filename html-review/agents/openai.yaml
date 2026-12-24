@@ -1,0 +1,14 @@
+interface:
+  display_name: HTML Review
+  short_description: Add inline comments and export HTML feedback as Markdown
+  default_prompt: Use $html-review to make a review copy of this HTML file so I can
+    annotate it and export feedback.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
